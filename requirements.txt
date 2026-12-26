@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+dotenv
+streamlit
+pydantic
+langchain-groq
+langchain-google-community
+langchain-community
+langgraph
+pypdf
+langchain-text-splitters

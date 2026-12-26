@@ -1,0 +1,24 @@
+Generative AI (GenAI)
+
+1. What is GenAI?
+Generative AI is a branch of artificial intelligence that creates new content, such as text, images, audio, video and code. It learns patterns from large amounts of data and uses those patterns to produce output in response to a prompt.
+
+2. How does it work?
+Many text-based GenAI systems use Large Language Models (LLMs). These models are often built on the transformer architecture, which uses attention to weigh how words relate to each other. Text is split into small units called tokens, and the model generates a response by predicting one token at a time. Image generators often use a different method called diffusion, which gradually turns random noise into a picture.
+
+3. Key concepts
+Prompt: the instruction or question given to the model.
+Token: a small piece of text, such as a word or part of a word.
+Embedding: a list of numbers that represents the meaning of text.
+Fine-tuning: further training a model on data for a specific task.
+RAG (Retrieval-Augmented Generation): finding relevant documents and giving them to the model so its answer is grounded in them.
+Hallucination: a confident answer that is false or made up.
+
+4. Common uses
+GenAI is used for chatbots, summarising documents, translation, writing code, creating images and searching company knowledge.
+
+5. Limitations
+GenAI can make mistakes, reflect bias found in its training data and miss recent events. It can also raise privacy and copyright concerns. People should check important output before relying on it.
+
+6. Traditional AI and GenAI
+Traditional AI mostly classifies or predicts, for example detecting spam. GenAI creates something new, for example drafting a reply to an email.
